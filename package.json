@@ -1,0 +1,22 @@
+{
+  "name": "com.luislabs.statemachine",
+  "displayName": "State Machine",
+  "description": "A library to help you manage your states in Unity",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "keywords": [
+    "state",
+    "smart",
+    "library",
+    "AI",
+    "Finite State Machine",
+    "NPC"
+  ],
+  "category": "Tools",
+  "dependencies": {},
+  "author": {
+    "name": "Luis's Labs",
+    "url": "https://luislabs.com"
+  },
+  "documentationUrl": "https://github.com/Louiixx-h/state-machine-unity/blob/main/README.md"
+}
